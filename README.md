@@ -46,8 +46,8 @@ Mangas/
 │   ├── Covers/
 │   │   ├── 1.jpg
 │   │   └── 2.jpg
-│   ├── MERGED_CBZ/
-│   └── KCC_CONVERTED/
+│   ├── MERGED_CBZ/ # folder automatically created if it does not already exist
+│   └── KCC_CONVERTED/ # folder automatically created if it does not already exist
 │
 └── Manga 2/
     ├── Manga 2 Vol. 1/
@@ -88,7 +88,7 @@ MANGA_PATH = Path(r"path/to/Mangas")
 Run the script from a terminal:
 
 ```bash
-python manga_converter.py "Manga Title"
+python convert-manga.py "Manga Title"
 ```
 
 ### Optional Arguments
@@ -96,19 +96,19 @@ python manga_converter.py "Manga Title"
 **Specify the author:**
 
 ```bash
-python manga_converter.py "Manga Title" --author "Author Name"
+python convert-manga.py "Manga Title" --author "Author Name"
 ```
 
 **Specify the output format:**
 
 ```bash
-python manga_converter.py "Manga Title" --format EPUB
+python convert-manga.py "Manga Title" --format EPUB
 ```
 
 **Specify both:**
 
 ```bash
-python manga_converter.py "Manga Title" --author "Author Name" --format AZW3
+python convert-manga.py "Manga Title" --author "Author Name" --format AZW3
 ```
 
 Supported output formats:
