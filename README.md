@@ -155,7 +155,3 @@ These settings are passed directly to the KCC command-line executable.
 - Chapters and volumes are processed in natural numerical order.
 - Missing cover images do not prevent volume processing.
 - Kindle Comic Converter must be installed separately and its executable path configured before running the script.
-
-## License
-
-Add your preferred license here if you intend to distribute or open-source the project.
