@@ -81,7 +81,7 @@ MANGA_PATH = Path(r"path/to/Mangas")
 - `KCC_PATH`: Location of the Kindle Comic Converter command-line executable.
 - `MANGA_PATH`: Main directory containing all manga title folders.
 
-Kindle Comic Converter (KCC_PATH): Requires the command-line version of KCC. The script was developed using KCC 13.0.2 for Windows (64-bit).
+**Kindle Comic Converter (KCC_PATH):** Requires the command-line version of KCC. The script was developed using KCC 13.0.2 for Windows (64-bit).
 
 ## Usage
 
